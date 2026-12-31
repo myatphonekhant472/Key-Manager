@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Key Manager icon: GC logo shape in solid green (#2FBF9B) —
+     outer C ring + inner power symbol, scaled into the safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M78.6,39.2 A27.9,27.9 0 1,0 78.6,68.8"
+        android:strokeWidth="9"
+        android:strokeColor="#2FBF9B"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M63.8,44.2 A13.1,13.1 0 1,1 44.2,44.2"
+        android:strokeWidth="5.7"
+        android:strokeColor="#2FBF9B"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M54,37.6 L54,50.7"
+        android:strokeWidth="5.7"
+        android:strokeColor="#2FBF9B"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+</vector>

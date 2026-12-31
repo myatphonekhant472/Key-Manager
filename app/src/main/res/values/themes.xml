@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.KeyManager" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#01201d</item>
+        <item name="android:statusBarColor">#01201d</item>
+        <item name="android:navigationBarColor">#01201d</item>
+        <item name="android:colorAccent">#2ee6b8</item>
+    </style>
+</resources>
